@@ -3,7 +3,7 @@
         'name' => 'codigoconjuan/app-salon_php_mvc_js_sass',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => 'c5671a0a927382a9cda0641c89a0ce55154358b4',
+        'reference' => 'bb3727b4ec98b38a11a3f74b1695c040f700fe54',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'codigoconjuan/app-salon_php_mvc_js_sass' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'c5671a0a927382a9cda0641c89a0ce55154358b4',
+            'reference' => 'bb3727b4ec98b38a11a3f74b1695c040f700fe54',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
